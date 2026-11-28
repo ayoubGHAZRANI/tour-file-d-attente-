@@ -1,0 +1,36 @@
+{
+  "inputs": [
+    "p",
+    "n"
+  ],
+  "gates": [
+    {
+      "id": "g6",
+      "type": "NOT",
+      "in": [
+        "p"
+      ]
+    },
+    {
+      "id": "g7",
+      "type": "AND",
+      "in": [
+        "g6",
+        "n"
+      ]
+    },
+    {
+      "id": "g8",
+      "type": "NOR",
+      "in": [
+        "p",
+        "n"
+      ]
+    }
+  ],
+  "outputs": {
+    "servirP": "p",
+    "servirN": "g7",
+    "attendre": "g8"
+  }
+}

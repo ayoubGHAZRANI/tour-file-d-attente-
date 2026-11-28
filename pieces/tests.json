@@ -1,0 +1,16 @@
+{
+  "cas": [
+    {
+      "scenario": "A,A,appel",
+      "attendu": "A001"
+    },
+    {
+      "scenario": "B,PB,appel",
+      "attendu": "P001"
+    },
+    {
+      "scenario": "C,A,appel,appel",
+      "attendu": "C001"
+    }
+  ]
+}

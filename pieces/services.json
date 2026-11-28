@@ -1,0 +1,17 @@
+{
+  "liste": [
+    {
+      "lettre": "A",
+      "nom": "État civil"
+    },
+    {
+      "lettre": "B",
+      "nom": "Légalisation"
+    },
+    {
+      "lettre": "C",
+      "nom": "Paiements"
+    }
+  ],
+  "prioritaire": "P"
+}
